@@ -1,5 +1,5 @@
 # CS3 Pair Assessment: Fare System
-# Authors: (Jo Adrian P. Flores, Ashton Brent Jerez)
+# Authors: (write your full names here)
 # Section: (Sodium)
 from abc import ABC, abstractmethod
 class Vehicle(ABC):
@@ -14,17 +14,7 @@ class Vehicle(ABC):
         return self.__plate_number
         
     def set_plate_number(self, plate_number):
-        self.__plate_number = plate_number
-        
-    def get_capacity(self):
-         return self.__capacity
-
-    def set_capacity(self, capacity):
-        if type(capacity) == int and capacity > 0:
-            self.__capacity = capacity
-        else:
-            print("Invalid capacity.")
-
+        self.__plate_number = plate_number        
 
     @abstractmethod
     def compute_fare(self, distance_km):
