@@ -92,11 +92,8 @@ class Tricycle(Vehicle):
         return 20.00 + (distance_km - 2) * 5.00
 
     def describe(self):
-        return (
-            f"Tricycle Plate: {self.get_plate_number()}, "
-            f"Capacity: {self.get_capacity()}, "
-            f"Barangay: {self.__barangay}]"
-        )
+        return (f"Tricycle Plate: {self.get_plate_number()} | Capacity: {self.get_capacity()}| Barangay: {self.__barangay}")
+           
 # ===== Test code (Part 6 only) =====
 jeep = Jeepney("NXT 4521", 22, "Cubao - Quiapo")
 trike = Tricycle("TRX 108", 3, "San Isidro")
