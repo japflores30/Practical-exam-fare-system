@@ -70,7 +70,7 @@ class Jeepney(Vehicle):
         total_fare = base_fare + (extra_km * rate_per_extra_km)
         return round(total_fare, 2)
     def describe(self):
-        print(f"Jeepney {self.get_plate_number} | Route: {self.get_route} | Seats: {self.get_capacity} ")
+        print(f"Jeepney {self.get_plate_number()} | Route: {self.get_route()} | Seats: {self.get_capacity()} ")
 
 # ===== Tricycle class (Developer B) =====
 class Tricycle(Vehicle):
@@ -93,7 +93,7 @@ class Tricycle(Vehicle):
 
     def describe(self):
         return (
-            f"Tricycle [Plate: {self.get_plate_number()}, "
+            f"Tricycle Plate: {self.get_plate_number()}, "
             f"Capacity: {self.get_capacity()}, "
             f"Barangay: {self.__barangay}]"
         )
