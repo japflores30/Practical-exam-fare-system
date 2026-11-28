@@ -1,6 +1,6 @@
 # CS3 Pair Assessment: Fare System
 # Authors: (write your full names here)
-# Section: (write your section here)
+# Section: (Sodium)
 from abc import ABC, abstractmethod
 class Vehicle(ABC):
     
@@ -9,12 +9,6 @@ class Vehicle(ABC):
     def __init__(self, plate_number, capacity):
         self.__plate_number = plate_number
         self.__capacity = capacity
-        
-    def get_plate_number(self):
-        return self.__plate_number
-        
-    def set_plate_number(self, plate_number):
-        self.__plate_number = plate_number
         
 # TODO (Part 2): write get_capacity() and set_capacity(capacity).
 # set_capacity only accepts a whole number greater than 0.
