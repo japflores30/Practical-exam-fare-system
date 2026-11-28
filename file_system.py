@@ -5,7 +5,7 @@
 from abc import ABC, abstractmethod
 class Vehicle(ABC):
     
-"""Abstract base class for every public vehicle."""
+    """Abstract base class for every public vehicle."""
 
     def __init__(self, plate_number, capacity):
         self.__plate_number = plate_number
