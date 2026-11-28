@@ -1,6 +1,6 @@
 # CS3 Pair Assessment: Fare System
-# Authors: (write your full names here)
-# Section: (write your section here)
+# Authors: (Jo Adrian P. Flores, Ashton Brent Jerez)
+# Section: (Sodium)
 from abc import ABC, abstractmethod
 class Vehicle(ABC):
     
